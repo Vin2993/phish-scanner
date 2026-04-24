@@ -1,0 +1,66 @@
+MIME-Version: 1.0
+From: "DHL Express Delivery" <tracking@dhl-delivery-notification.xyz>
+To: victim@company.com
+Return-Path: <noreply@cheap-mailer.buzz>
+Subject: Your DHL Package Is Waiting - Delivery Attempt Failed
+Date: Thu, 24 Apr 2026 07:30:00 +0000
+Message-ID: <track9988@dhl-delivery-notification.xyz>
+Authentication-Results: mx.company.com;
+    spf=softfail smtp.mailfrom=dhl-delivery-notification.xyz;
+    dkim=none;
+    dmarc=fail header.from=dhl-delivery-notification.xyz
+Received: from unknown (198.51.100.77)
+    by mx.company.com with SMTP;
+    Thu, 24 Apr 2026 07:30:08 +0000
+Content-Type: multipart/mixed;
+    boundary="----=_Boundary_DHL"
+
+------=_Boundary_DHL
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body style="font-family: Arial; padding: 20px;">
+<div style="max-width: 600px; margin: 0 auto; border: 1px solid #ddd; padding: 20px;">
+    <div style="background: #fc0; padding: 15px; text-align: center;">
+        <h1 style="color: #c00; margin: 0;">DHL Express</h1>
+    </div>
+    
+    <h3>Dear Customer,</h3>
+    
+    <p>We attempted to deliver your package today but no one was available 
+    to sign for it.</p>
+    
+    <p><strong>Tracking Number:</strong> DHL-7729301884<br>
+    <strong>Status:</strong> Delivery Failed - Action Required</p>
+    
+    <p>To reschedule your delivery, please click the link below and 
+    confirm your delivery address:</p>
+    
+    <p><a href="https://dhl.tracking-update.confirm-delivery.microsfot-secure.xyz/reschedule?id=7729301884">
+        Click Here to Reschedule Delivery
+    </a></p>
+    
+    <p>Alternatively, please find the shipping label attached. Print it 
+    and bring it to your nearest DHL service point.</p>
+    
+    <p style="color: #999; font-size: 11px;">
+    If you do not reschedule within 48 hours, the package will be 
+    returned to sender.
+    </p>
+    
+    <p style="color: #999; font-size: 11px;">
+    DHL International GmbH. Charles-de-Gaulle-Str. 20, 53113 Bonn, Germany
+    </p>
+</div>
+</body>
+</html>
+
+------=_Boundary_DHL
+Content-Type: application/octet-stream; name="DHL_Shipping_Label.pdf.exe"
+Content-Disposition: attachment; filename="DHL_Shipping_Label.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AAFake64ContentForDemo==
+
+------=_Boundary_DHL--

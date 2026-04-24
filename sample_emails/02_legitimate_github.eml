@@ -1,0 +1,41 @@
+MIME-Version: 1.0
+From: "GitHub" <noreply@github.com>
+To: vinnywork54@gmail.com
+Subject: [GitHub] A new device has signed in to your account
+Date: Thu, 24 Apr 2026 14:22:00 +0000
+Message-ID: <0102018f1234abcd@github.com>
+Authentication-Results: mx.google.com;
+    spf=pass smtp.mailfrom=github.com;
+    dkim=pass header.d=github.com;
+    dmarc=pass header.from=github.com
+DKIM-Signature: v=1; a=rsa-sha256; d=github.com; s=pf2023;
+    h=from:to:subject:date:message-id;
+    bh=abc123def456;
+    b=FAKE_DKIM_SIGNATURE_FOR_DEMO
+Received-SPF: pass (google.com: domain of noreply@github.com designates 192.30.252.192 as permitted sender)
+Received: from out-12.smtp.github.com (192.30.252.192)
+    by mx.google.com with ESMTPS;
+    Thu, 24 Apr 2026 14:22:03 +0000
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Vin2993,
+
+A new device signed in to your GitHub account.
+
+Device: Chrome on Windows
+IP address: 81.2.69.142
+Location: London, United Kingdom
+Time: April 24, 2026 at 14:20 UTC
+
+If this was you, no further action is needed.
+
+If you did not sign in from this device, please secure your account:
+https://github.com/settings/security
+
+Thanks,
+The GitHub Team
+
+--
+GitHub, Inc.
+88 Colin P Kelly Jr St, San Francisco, CA 94107

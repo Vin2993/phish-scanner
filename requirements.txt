@@ -1,0 +1,4 @@
+# phish-scanner dependencies
+# Core tool has zero external dependencies — runs on Python 3.8+ stdlib only.
+# Test dependencies:
+pytest>=7.0

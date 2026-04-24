@@ -1,0 +1,72 @@
+MIME-Version: 1.0
+From: "Microsoft Security Team" <security-noreply@microsfot-secure.xyz>
+To: victim@company.com
+Reply-To: ms-support-team@gmail.com
+Return-Path: <bounce@bulk-mailer.top>
+Subject: [URGENT] Your Microsoft Account Has Been Suspended - Immediate Action Required
+Date: Thu, 24 Apr 2026 09:15:00 +0000
+Message-ID: <abc123@microsfot-secure.xyz>
+X-Mailer: PHPMailer 6.5.0
+Authentication-Results: mx.company.com;
+    spf=fail smtp.mailfrom=microsfot-secure.xyz;
+    dkim=fail header.d=microsfot-secure.xyz;
+    dmarc=fail header.from=microsfot-secure.xyz
+Received-SPF: fail (domain of microsfot-secure.xyz does not designate 45.33.32.156 as permitted sender)
+Received: from mail-out.bulk-mailer.top (45.33.32.156)
+    by mx.company.com with SMTP;
+    Thu, 24 Apr 2026 09:15:05 +0000
+Received: from localhost (unknown [10.0.0.1])
+    by mail-out.bulk-mailer.top with ESMTP;
+    Thu, 24 Apr 2026 09:14:58 +0000
+Content-Type: multipart/mixed;
+    boundary="----=_Part_12345"
+
+------=_Part_12345
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body style="font-family: Arial, sans-serif; padding: 20px;">
+<div style="max-width: 600px; margin: 0 auto;">
+    <img src="https://microsfot-secure.xyz/images/ms-logo.png" alt="Microsoft" style="width:120px;">
+    <hr>
+    <h2 style="color: #d83b01;">Security Alert: Account Suspended</h2>
+    
+    <p>Dear Valued Customer,</p>
+    
+    <p>We have detected <strong>unauthorized access</strong> to your Microsoft account. 
+    Your account has been <strong>temporarily suspended</strong> due to suspicious activity 
+    detected from an unrecognized device.</p>
+    
+    <p>If you do not verify your identity within <strong>24 hours</strong>, your account 
+    will be <strong>permanently disabled</strong> and all data will be deleted.</p>
+    
+    <p><strong>Click below to verify your account immediately:</strong></p>
+    
+    <p style="text-align: center;">
+        <a href="https://microsfot-secure.xyz/login/verify-account?user=victim@company.com&token=abc123" 
+           style="background-color: #0078d4; color: white; padding: 12px 30px; text-decoration: none; border-radius: 4px; font-weight: bold;">
+            Verify My Account Now
+        </a>
+    </p>
+    
+    <p>If you did not request this verification, please enter your password and 
+    security details to confirm your identity.</p>
+    
+    <p style="color: #666; font-size: 12px;">
+    This is an automated security notification from Microsoft Corporation.<br>
+    One Microsoft Way, Redmond, WA 98052<br>
+    © 2026 Microsoft Corporation. All rights reserved.
+    </p>
+</div>
+</body>
+</html>
+
+------=_Part_12345
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12; name="Account_Verification_Form.xlsm"
+Content-Disposition: attachment; filename="Account_Verification_Form.xlsm"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAIAFake1234567890FakeBase64ContentForDemoOnly==
+
+------=_Part_12345--
